@@ -1,0 +1,56 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Private configuration
+wifi_config.h
+wifi_config.h.*
+.env
+.env.*
+*.pem
+*.key
+
+# Firmware build artifacts
+build/
+build_*/
+.pio/
+*.uf2
+*.elf
+*.bin
+*.o
+*.a
+*.hex
+*.map
+
+# Development backups
+checkpoints/
+firmware_checkpoints/
+*.backup*
+*.before*
+*.original
+*.v2
+*.v3
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated runtime results
+vision/results/
+odometry/results/
+*.log
+
+# Micro-ROS generated build files
+.build/
+
+# Micro-ROS generated build files
+.build/
+
+# Generated micro-ROS library and headers
+firmware/pico_fusion/libmicroros/
